@@ -1,0 +1,122 @@
+/* --- Estilos Base --- */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+html { scroll-behavior: smooth; }
+body { background-color: #121212; color: #e0e0e0; line-height: 1.6; }
+
+/* --- Navegación --- */
+header {
+    background: #1e1e1e;
+    padding: 15px 50px;
+    position: fixed;
+    width: 100%;
+    top: 0;
+    z-index: 1000;
+    border-bottom: 1px solid #333;
+}
+nav { display: flex; justify-content: space-between; align-items: center; max-width: 1200px; margin: auto; }
+.logo { color: #00c6ff; font-weight: bold; font-size: 1.5rem; }
+nav ul { display: flex; list-style: none; gap: 20px; }
+nav ul li a { color: #ffffff; text-decoration: none; font-weight: bold; transition: 0.3s; }
+nav ul li a:hover { color: #00c6ff; }
+
+/* --- Hero (Inicio) --- */
+.hero {
+    height: 90vh;
+    background: linear-gradient(135deg, #0f0c29, #302b63);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    text-align: center;
+    padding-top: 80px;
+}
+.hero img {
+    width: 180px;
+    height: 180px;
+    border-radius: 50%;
+    border: 4px solid #00c6ff;
+    margin-bottom: 25px;
+    object-fit: cover;
+}
+.btn-cv {
+    padding: 12px 30px;
+    background: transparent;
+    color: #00c6ff;
+    border: 2px solid #00c6ff;
+    border-radius: 12px;
+    cursor: pointer;
+    font-weight: bold;
+    margin-top: 50px; /* Botón bien abajo */
+    transition: 0.3s;
+    text-transform: uppercase;
+}
+.btn-cv:hover {
+    background: #00c6ff;
+    color: #121212;
+    box-shadow: 0 0 20px rgba(0, 198, 255, 0.4);
+}
+
+/* --- SECCIÓN SOBRE MÍ (CAMBIOS PARA HACERLA MÁS GRANDE) --- */
+.section-large {
+    background-color: #1a1a1a;
+    padding: 120px 20px; /* Aumentamos mucho el espacio vertical */
+    text-align: center;
+}
+.section-large h2 {
+    font-size: 3rem; /* Título más grande */
+    margin-bottom: 30px;
+}
+.about-text {
+    font-size: 1.4rem; /* Texto de párrafo más grande */
+    max-width: 850px; /* Evita que el texto sea demasiado ancho y difícil de leer */
+    margin: 0 auto;
+    line-height: 1.8;
+    color: #cccccc;
+}
+
+/* --- Proyectos --- */
+.projects-grid {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 25px;
+    max-width: 1000px;
+    margin: 0 auto;
+}
+.project-card {
+    background: #1e1e1e;
+    padding: 30px;
+    border-radius: 15px;
+    border: 1px solid #333;
+    transition: all 0.3s ease;
+    text-align: center;
+    width: 320px;
+}
+.project-card:hover {
+    border-color: #00c6ff;
+    transform: translateY(-10px);
+}
+.project-card i { font-size: 2.5rem; color: #00c6ff; margin-bottom: 15px; }
+
+/* --- Secciones Generales y Habilidades --- */
+.section-dark-alt { background-color: #1a1a1a; padding: 80px 20px; text-align: center; }
+.section-dark { background-color: #121212; padding: 80px 20px; text-align: center; }
+h2 { font-size: 2.2rem; margin-bottom: 40px; color: #00c6ff; }
+
+.skills { max-width: 500px; margin: auto; }
+.skill { margin: 25px 0; text-align: left; }
+.bar { background: #333; height: 12px; border-radius: 10px; }
+.progress { height: 100%; background: #00c6ff; border-radius: 10px; }
+
+/* --- Contacto y Footer --- */
+.simple-contact { font-size: 1.2rem; line-height: 2.5; text-align: center; }
+.simple-contact a { color: #00c6ff; text-decoration: none; }
+.simple-contact a:hover { text-decoration: underline; }
+
+footer { padding: 50px; text-align: center; color: #555; border-top: 1px solid #222; }
